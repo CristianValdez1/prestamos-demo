@@ -1,10 +1,10 @@
-# 📒 Préstamos — pedidos y aportes entre familia
+# Préstamos y aportes
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
 App web para que una persona **pida apoyo económico** (monto, motivo y comprobante) y los demás **aporten** hasta cubrirlo. Queda registrado quién dio cuánto, con fecha y hora, y todos ven el tablón con los totales y lo que falta devolver.
 
-> *Small web app to request and track money contributions within a family: requests, partial contributions, repayments confirmed by the receiver, and full history.*
+> *Small web app to request and track money contributions within a group: requests, partial contributions, repayments confirmed by the receiver, and full history.*
 
 **[▶ Probar la demo](https://prestamos-demo.netlify.app/)**: cambia de persona arriba y prueba pedir, aportar y devolver.
 
@@ -26,7 +26,7 @@ App web para que una persona **pida apoyo económico** (monto, motivo y comproba
 
 ## 📸 Captura
 
-![Préstamos en familia](capturas/10-prestamos.png)
+![Préstamos y aportes](capturas/10-prestamos.png)
 
 ---
 
