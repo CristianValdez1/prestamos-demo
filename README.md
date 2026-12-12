@@ -6,7 +6,7 @@ App web para que una persona **pida apoyo económico** (monto, motivo y comproba
 
 > *Small web app to request and track money contributions within a group: requests, partial contributions, repayments confirmed by the receiver, and full history.*
 
-**[▶ Probar la demo](https://prestamos-demo.netlify.app/)**: cambia de persona arriba y prueba pedir, aportar y devolver.
+**[▶ Probar la demo](https://prestamo-demo.netlify.app/)**: cambia de persona arriba y prueba pedir, aportar y devolver.
 
 > ℹ️ Es una **muestra pública** con nombres y montos inventados. La app real es privada.
 
