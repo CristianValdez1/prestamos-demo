@@ -8,7 +8,7 @@ App web para que una persona **pida apoyo económico** (monto, motivo y comproba
 
 **[▶ Probar la demo](https://prestamo-demo.netlify.app/)**: cambia de persona arriba y prueba pedir, aportar y devolver.
 
-> ℹ️ Es una **muestra pública** con nombres y montos inventados. La app real es privada.
+> **Sobre el código de este repositorio:** es una versión de muestra en HTML, CSS y JavaScript que funciona sin servidor, con nombres y montos inventados. **La app real** es una PWA en JavaScript que se instala en el celular y guarda los datos en un servidor con funciones en la nube. Ese código es privado porque maneja datos de personas reales.
 
 ---
 
